@@ -22,4 +22,4 @@
 
  * **Puntito encontrado por mi compañera luisa**
  
- [alt text](image.png)
+ ![pantallazo mi papa](image.png)
