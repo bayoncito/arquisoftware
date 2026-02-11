@@ -22,3 +22,4 @@
 
  * **Puntito encontrado por mi compañera luisa**
  
+ [alt text](image.png)
