@@ -1,0 +1,35 @@
+pwd - comando de conocimiento de directorio
+
+ls - lista de carpetas
+
+cd - ingresar a un directorio en especifico
+
+history - historial de comandos
+
+mkdir - crear una carpeta
+
+
+git config --global user.name "bayoncito" - estilo de inicio de sesión de git desde consola
+
+git config --global user.email "andresbayon22@gmail.com" - segunda parte del inicio de sesión 
+
+
+touch "nombre del archivo" . extensión tipo de archivo -- para crear un arcihvo en la carpeta donde se esta realizando todo
+
+git log -- para ver la cantidad de commits que se han hecho en el repositorio
+
+git status para visualizar si algún archivo tuvo un cambio y no se haya guardado
+
+git reset "código del commit al que se quiere volver" (--hard o --soft) -- comando para volver a commit en especifico
+
+git Branch -- para visualizar las ramas existentes
+
+git Branch "nombre de la rama" -- para crear la rama adicional que se necesite
+
+git checkout "nombre de la rama" -- para moverse hacia la rama que se necesite
+
+git add . -- comando para subir todos los cambios de los archivos por guardar
+
+git commit -m "nombre del guardado" -- para subir todos los cambios realizados y guardados 
+
+git push "rama a donde se quiere subir la info"

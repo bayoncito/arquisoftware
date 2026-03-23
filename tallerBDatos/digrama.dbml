@@ -1,0 +1,47 @@
+
+Table pacientes {
+  id_cedula integer [primary key]
+  cedula integer [unique]
+  nombre varchar
+  fecha_nacimiento timestamp
+  tipo_sangre varchar
+}
+
+Table personal_medico {
+  id_personal integer [primary key]
+  nombre varchar
+  tarjeta_profesional varchar [unique]
+  especialidad varchar
+}
+
+Table citas_medicas {
+  id_cita integer [primary key]
+  id_paciente integer
+  id_personal integer 
+  fecha_cita timestamp 
+  motivo varchar
+}
+
+Table historias_clinicas{
+  id_historia integer [primary key]
+  id_cita integer [unique]
+  diagnostico varchar
+  tratamiento varchar
+}
+
+Table signos_vitales{
+  id_registro integer [primary key]
+  frecuencia_cardiaca integer
+  temperatura decimal
+  fecha_hora timestamp
+  id_paciente integer
+}
+
+
+Ref: "pacientes"."id_cedula" < "citas_medicas"."id_paciente"
+
+Ref: "personal_medico"."id_personal" < "citas_medicas"."id_personal"
+
+Ref: "citas_medicas"."id_cita" < "historias_clinicas"."id_cita"
+
+Ref: "signos_vitales"."id_paciente" < "pacientes"."id_cedula"
